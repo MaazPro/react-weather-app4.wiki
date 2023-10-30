@@ -1,9 +1,9 @@
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 1: Imports React and `useState` hook from React library.
+* Line 2 - 5: Constant named `api` the stores 2 attributes `key` and `base`. The first attribute holds the unique key of the api and the second attribute holds the url of the api. 
+* Line 7:This is a React functional component named `App`. It is a JavaScript function that returns JSX, defining the structure and behavior of a web page.
+* Line 8 - 9: These lines use the `useState` hook to declare and initialize two state variables, `query` and `weather`. `query` is initialized as an empty string, and `weather` is initialized as an empty object.
+* Line 11 - 21: This is a JavaScript function `search` that handles user input for searching weather data. It uses the `fetch` API to make an HTTP request to a weather API and updates the `weather` state with the fetched data.
+* Line 23 - 33: This is a JavaScript function declaration named `dateBuilder`. It takes a `Date` object `d` as an argument and formats it to return a string representing the day, date, month, and year.
 * Line :
 * Line :
 * Line :
