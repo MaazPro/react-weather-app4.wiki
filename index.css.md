@@ -46,41 +46,27 @@
 * Line 71: This property applies an italic font style to the text within the `.date` elements.
 * Line 72: This property aligns the text within the `.date` elements to the center, horizontally.
 * Line 73: This property adds a shadow effect to the text within the `.date` elements. The shadow has a horizontal offset of 2 pixels, a vertical offset of 2 pixels, and is semi-transparent with an rgba color of (50, 50, 70, 0.5). This creates a subtle text shadow effect with a slight offset and transparency.
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 76: This CSS rule targets elements with the class `.weather-box`. The styles within these curly braces will be applied to elements with this class.
+* Line 77: This property sets the horizontal alignment of the text content within the `.weather-box` elements to "center." This means that any text or inline elements inside the `.weather-box` will be centered within the container, providing a centered text alignment.
+* Line 80: This CSS rule targets elements with the class `.temp` that are descendants of elements with the class `.weather-box`. The styles within these curly braces will be applied to these specific elements.
+* Line 81: This property sets the position of the `.temp` elements to "relative." This allows for positioning relative to their normal position within the document flow.
+* Line 82: This property makes the `.temp` elements display as inline-block elements, allowing them to flow horizontally and align next to each other.
+* Line 83: This property adds a top and bottom margin of 30 pixels and horizontally centers the `.temp` elements using "auto" for the left and right margins.
+* Line 84: This property sets the background color of the `.temp` elements to a semi-transparent white color with an alpha (opacity) value of 0.2.
+* Line 85: This property rounds the corners of the `.temp` elements, giving them a rounded appearance with a radius of 16 pixels.
+* Line 87: This property adds 15 pixels of padding to the top and bottom and 25 pixels of padding to the left and right of the `.temp` elements.
+* Line 89: This property sets the text color of the `.temp` elements to white (#FFF), making the text appear in white color.
+* Line 90: This property defines the font size for the text within the `.temp` elements, setting it to 102 pixels.
+* Line 91: This property sets the font weight to 900, making the text appear with a very bold or heavy font weight.
+* Line 93: This property adds a text shadow effect to the text within the `.temp` elements. The shadow has a horizontal offset of 3 pixels, a vertical offset of 6 pixels, and is semi-transparent with an rgba color of (50, 50, 70, 0.5).
+* Line 94: This property aligns the text within the `.temp` elements to the center, both horizontally and vertically.
+* Line 95: This property adds a shadow effect to the `.temp` elements, creating a visual effect of them being slightly elevated. The shadow has a horizontal offset of 3 pixels, a vertical offset of 6 pixels, and is semi-transparent with an rgba color of (0, 0, 0, 0.2).
+* Line 98: This CSS rule targets elements with the class `.weather` that are descendants of elements with the class `.weather-box`. The styles within these curly braces will be applied to these specific elements.
+* Line 99: This property sets the text color of the `.weather` elements to white (#FFF), making the text appear in white color.
+* Line 100: This property defines the font size for the text within the `.weather` elements, setting it to 48 pixels.
+* Line 101: This property sets the font weight to 700, making the text appear with a bold font weight.
+* Line 102: This property adds a text shadow effect to the text within the `.weather` elements. The shadow has a horizontal offset of 3 pixels, a vertical offset of 3 pixels, and is semi-transparent with an rgba color of (50, 50, 70, 0.5). This creates a subtle text shadow effect with a slight offset and transparency.
+
 ```css
 1 * {
 2  margin: 0;
