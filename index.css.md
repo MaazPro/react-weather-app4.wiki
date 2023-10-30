@@ -39,13 +39,13 @@
 * Line 62: This property sets the font weight to 500, making the text appear with a semi-bold font weight.
 * Line 63: This property aligns the text within the `.location` elements to the center, horizontally.
 * Line 64: This property adds a shadow effect to the text within the `.location` elements. The shadow has a horizontal offset of 3 pixels, a vertical offset of 3 pixels, and is semi-transparent with an rgba color of (50, 50, 70, 0.5). This creates a subtle text shadow effect with a slight offset and transparency.
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 67: This CSS rule targets the elements with the class `.date` that are descendants of elements with the class `.location-box`. The styles within these curly braces will be applied to these specific elements.
+* Line 68: This property sets the text color of the `.date` elements to white (#FFF), making the text appear in white color.
+* Line 69: This property defines the font size for the text within the `.date` elements, setting it to 20 pixels.
+* Line 70: This property sets the font weight to 300, making the text appear with a light or thin font weight.
+* Line 71: This property applies an italic font style to the text within the `.date` elements.
+* Line 72: This property aligns the text within the `.date` elements to the center, horizontally.
+* Line 73: This property adds a shadow effect to the text within the `.date` elements. The shadow has a horizontal offset of 2 pixels, a vertical offset of 2 pixels, and is semi-transparent with an rgba color of (50, 50, 70, 0.5). This creates a subtle text shadow effect with a slight offset and transparency.
 * Line :
 * Line :
 * Line :
