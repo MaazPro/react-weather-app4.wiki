@@ -4,20 +4,19 @@
 * Line 8 - 9: These lines use the `useState` hook to declare and initialize two state variables, `query` and `weather`. `query` is initialized as an empty string, and `weather` is initialized as an empty object.
 * Line 11 - 21: This is a JavaScript function `search` that handles user input for searching weather data. It uses the `fetch` API to make an HTTP request to a weather API and updates the `weather` state with the fetched data.
 * Line 23 - 33: This is a JavaScript function declaration named `dateBuilder`. It takes a `Date` object `d` as an argument and formats it to return a string representing the day, date, month, and year.
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 36: This is a `<div>` element with a className attribute. The class name is determined dynamically based on conditional checks. 
+* Line 37: This is an HTML5 <main> element used to define the main content of a web page.
+* Line 38: A container `<div>` for a search input field.
+* Line 39 - 46: An `<input>` element for the search bar. It has event handlers for `onChange`, `onKeyPress`, and is controlled by the `query` state variable.
+* Line 48: This is a conditional JSX block. It checks if `weather.main` is not `undefined` and renders the content inside the block if the condition is true. If the condition is false, it renders an empty string.
+* Line 50: A container for location information.
+* Line 51: Display of the location (city and country) fetched from the `weather` object.
+* Line 52: Display of the current date formatted using the `dateBuilder` function.
+* Line 54: A container for weather information.
+* Line 55 - 57: Display of the temperature in degrees Celsius, rounded to the nearest integer, fetched from the `weather` object.
+* Line 58: Display of the main weather condition fetched from the `weather` object.
+* Line 67: This exports the App component as the default export of the module, making it available for use in other parts of the application.
+
 ```javascript
 1 import React, { useState } from 'react';
 2 const api = {
