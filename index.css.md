@@ -1,3 +1,60 @@
+* Line 1: The asterisk (*) is a universal selector that targets all elements in the HTML document.
+* Line 2: This CSS rule sets the margin of all elements to 0. Margins are the spaces around the outside of an element.
+* Line 3: This CSS rule sets the padding of all elements to 0. Padding is the space inside an element, between its content and its border.
+* Line 4: This CSS property changes the box model for all elements to 'border-box'. In the 'border-box' model, the total width and height of an element include the content, padding, and border, but not the margin. This ensures that when you set a specific width or height for an element, it includes the padding and border without causing unexpected layout issues.
+* Line 7: This CSS selector targets the `<body>` element of an HTML document. The styles defined within these curly braces will be applied to the entire webpage's content.
+* Line 8: This CSS property sets the font family for text within the <body> element. In this case, it specifies two font choices `Montserrat` and `sans-serif`
+* Line 11: This CSS rule applies styles to elements with the class name "app." Elements with this class will have these styles.
+* Line 12: This property sets the background image for elements with the "app" class. It specifies the URL of the image file, which is './assets/cold-bg.jpg'.
+* Line 13: This property specifies how the background image should be sized and displayed. "Cover" means that the image will be scaled to cover the entire background, maintaining its aspect ratio and cropping as necessary to fit.
+* Line 14: This property sets the initial position of the background image within the element. In this case, it positions the image at the bottom of the element.
+* Line 15: This property defines a transition effect for changes in the element's style. It specifies a transition duration of 0.4 seconds and an easing function called 'ease,' which provides a smooth transition effect when the style changes.
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
 ```css
 1 * {
 2  margin: 0;
