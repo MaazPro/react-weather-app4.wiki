@@ -9,10 +9,36 @@
 * Line 13: This property specifies how the background image should be sized and displayed. "Cover" means that the image will be scaled to cover the entire background, maintaining its aspect ratio and cropping as necessary to fit.
 * Line 14: This property sets the initial position of the background image within the element. In this case, it positions the image at the bottom of the element.
 * Line 15: This property defines a transition effect for changes in the element's style. It specifies a transition duration of 0.4 seconds and an easing function called 'ease,' which provides a smooth transition effect when the style changes.
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 18: This CSS rule applies styles to elements that have both the class "app" and the class "warm." It targets elements with both of these classes.
+* Line 19: This property sets a different background image for elements with both the "app" and "warm" classes. It specifies the URL of the image file, which is './assets/warm-bg.jpg'.
+* Line 22: This CSS rule targets the `<main>` element in the HTML document. The styles within these curly braces will be applied to the content within the `<main>` element.
+* Line 23: This property sets the minimum height of the `<main>` element to cover at least the full height of the viewport. The unit "vh" stands for viewport height.
+* Line 24: This property applies a background image to the `<main>` element using a linear gradient. The gradient goes from top to bottom. It creates a fading effect from a slightly transparent black color (rgba(0, 0, 0, 0.2)) at the top to a more opaque black color (rgba(0, 0, 0, 0.75)) at the bottom.
+* Line 25: This property adds 25 pixels of padding to the content inside the `<main>` element. Padding creates space between the content and the edges of the element.
+* Line 28: This CSS rule targets elements with the class "search-box." The styles within these curly braces will be applied to elements that have this class.
+* Line 29: This property sets the width of the elements with the "search-box" class to 100% of their parent's width. This ensures that the elements span the entire width available to them.
+* Line 30: This property sets the margin for the elements with the "search-box" class. It defines a margin of 0 pixels for the top and right sides, 0 pixels for the left side, and 75 pixels for the bottom side. This creates spacing at the bottom of the elements, pushing other content down by 75 pixels.
+* Line 33: This CSS selector targets elements with the class "search-bar" that are descendants of elements with the class "search-box." The styles within these curly braces will be applied to these specific elements.
+* Line 34: This property sets the display property to "block" for the selected elements, making them render as block-level elements, typically stacking vertically.
+* Line 35: This property sets the width of the elements to 100% of their container, making them span the full width available.
+* Line 36: This property adds 15 pixels of padding to all four sides of the elements, creating spacing between the content and the element's border.
+* Line 38: This CSS property is used to remove the default styling for certain form elements (like buttons and checkboxes), making them look consistent across different browsers.
+* Line 39 - 41: These properties remove the default background, border, and outline styles for the elements, effectively resetting them to have no visual styling.
+* Line 43: This property sets the background color of the elements to a semi-transparent white color with an alpha (opacity) value of 0.5.
+* Line 44: This property rounds the corners of the element's bottom edge, giving it a rounded appearance with a larger radius for the bottom corners.
+* Line 45: This property applies a negative top margin, pulling the element upward by 25 pixels, creating an overlap with the element above it.
+* Line 47: This property adds a shadow to the bottom of the element, creating a visual effect of it being slightly elevated. The shadow has a horizontal offset of 0px, a vertical offset of 5px, and is semi-transparent.
+* Line 49: This property sets the text color of the elements to a dark gray color (#313131).
+* Line 50: This property defines the font size for the text within the elements, setting it to 20 pixels.
+* Line 52: This property adds a transition effect to the elements, with a duration of 0.4 seconds and an easing function of 'ease', which provides a smooth transition effect when the element's style changes.
+* Line 55: : This CSS rule targets the .search-bar element that is a descendant of an element with the class .search-box and is in the focused state
+* Line 56: This property sets the background color of the .search-bar element to a semi-transparent white color with an alpha (opacity) value of 0.75 when the element is in the focused state. This change in background color gives visual feedback to the user when they click or interact with the `search bar`, making it slightly lighter.
+* Line 59: This CSS rule targets the elements with the class `.location` that are descendants of elements with the class `.location-box`. The styles within these curly braces will be applied to these specific elements.
+* Line 60: This property sets the text color of the `.location` elements to white (#FFF), making the text appear in white color.
+* Line 61: This property defines the font size for the text within the `.location` elements, setting it to 32 pixels.
+* Line 62: This property sets the font weight to 500, making the text appear with a semi-bold font weight.
+* Line 63: This property aligns the text within the `.location` elements to the center, horizontally.
+* Line 64: This property adds a shadow effect to the text within the `.location` elements. The shadow has a horizontal offset of 3 pixels, a vertical offset of 3 pixels, and is semi-transparent with an rgba color of (50, 50, 70, 0.5). This creates a subtle text shadow effect with a slight offset and transparency.
 * Line :
 * Line :
 * Line :
